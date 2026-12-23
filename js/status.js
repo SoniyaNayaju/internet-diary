@@ -1,16 +1,16 @@
 function getStatusMeaning(code) {
   if (code === 200) {
-    return "The request was successful.";
+    return "Success! The server received and processed your request.";
   } else if (code === 301) {
-    return "The page has permanently moved.";
+    return "Moved permanently! This page has a new address.";
   } else if (code === 401) {
-    return "You need to log in to access this.";
+    return "Unauthorized! You need to log in first.";
   } else if (code === 403) {
-    return "You are not allowed to access this page.";
+    return "Forbidden! You don't have permission to access this page.";
   } else if (code === 404) {
-    return "The requested page was not found.";
+    return "Not found! The requested page doesn't exist.";
   } else {
-    return "Unknown status code.";
+    return "Unknown status code. We don't have an explanation for this code yet.";
   }
 }
 
