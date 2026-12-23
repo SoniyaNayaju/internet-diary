@@ -1,0 +1,30 @@
+# WEEK 1 — FINDINGS
+
+## 1. Foodmandu Website Findings
+
+**Website:** Foodmandu  
+**Domain:** foodmandu.com
+
+- **IP Address:** 13.67.9.10
+- **HTTP Status Code:** 200 OK
+- **Selected Header:** Server: Microsoft-IIS/10.0
+
+**What I understood:**
+
+The Server header provides information about the web server software handling website requests. In Foodmandu's response, it showed Microsoft-IIS/10.0. This suggests that the website uses Microsoft Internet Information Services (IIS) version 10.0 to serve its web content.
+
+The 200 OK status code means that my request to the website was successful.
+
+## 2. Questions and Observations
+
+**Which site didn't answer 200? What was the server trying to tell you?**
+
+Foodmandu responded with 200 OK. However, when I requested information about a non-existent GitHub user, GitHub returned 404 Not Found.
+
+This meant that the server could not find the requested user. I learned that HTTP status codes help us understand the result of a request.
+
+**What was the hardest thing in Week 1, and when did it finally make sense?**
+
+Understanding the Linux terminal and remembering commands was initially the hardest part for me. I was confused about directories, file locations, and how to create and view files.
+
+It started making sense when I practised commands such as pwd, cd, mkdir, and cat and understood how they worked together. Later, using dig and curl helped me understand how computers communicate with websites.

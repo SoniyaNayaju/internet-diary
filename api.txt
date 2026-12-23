@@ -1,0 +1,37 @@
+GITHUB ACCOUNT INFORMATION
+
+Account creation date: 2024-02-15
+Public repositories: 4
+
+******************
+
+NON-EXISTENT GITHUB USER
+
+Status Code: HTTP/2 404
+
+{
+  "message": "Not Found",
+  "status": "404"
+}
+
+Meaning: Requested resource not found
+
+******************************
+
+BASIC AUTHENTICATION EXPERIMENTS
+
+Experiment A - Correct credentials
+Status code: 200
+Meaning: Authentication successful. The server accepted the credentials.
+
+Experiment B - Wrong password
+Status code: 401
+Meaning: Authentication failed because the supplied password was incorrect.
+
+Experiment C - No credentials
+Status code: 401
+Meaning: Authentication failed because no credentials were provided.
+
+*****************************
+
+

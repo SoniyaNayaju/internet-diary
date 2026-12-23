@@ -1,0 +1,40 @@
+# WEEK 1 — RESEARCH
+
+## 1. IP Address Lookup
+
+**Website:** Foodmandu  
+**IP Address:** 13.67.9.10
+
+**Results from IPinfo:**
+
+- Country: Singapore (SG)
+- City: Singapore
+- Company/Network Operator: Microsoft Corporation
+- ASN: AS8075
+
+**My observation:**
+
+I was surprised to find that Foodmandu's IP address was associated with Singapore instead of Nepal. The network organization was Microsoft Corporation.
+This suggests that Foodmandu uses infrastructure associated with Microsoft's network, possibly for cloud hosting.
+It typically means that Foodmandu's website, servers, or network traffic are routed through or hosted on infrastucture located in Singapore, rather than the company physically operating from there. 
+
+**Helpful link:**
+https://ipinfo.io/13.67.9.10
+
+## 2. What is a CDN?
+
+A CDN (Content Delivery Network) is a network of servers distributed across different locations. It stores and delivers website content closer to users to improve loading speed and reliability.
+
+Since Foodmandu's IP address is associated with Singapore, a CDN could be one possible explanation. However, the IP lookup alone cannot confirm that Foodmandu uses a CDN. It could also be using cloud hosting in another country.
+
+**Helpful link:**
+https://www.cloudflare.com/learning/cdn/what-is-a-cdn/
+
+## 3. Research on the Server Header
+
+**Selected header:** Microsoft-IIS/10.0
+
+IIS stands for Internet Information Services. It is Microsoft's web server software used on Windows Server to host websites and web applications and handle requests from users.
+
+**Helpful link:**
+https://www.iis.net/overview
